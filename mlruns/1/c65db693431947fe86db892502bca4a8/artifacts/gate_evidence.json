@@ -1,0 +1,32 @@
+{
+    "complaint_id": "7637322",
+    "actual_desk": "Bank and transfers",
+    "original_messages": [
+        {
+            "role": "system",
+            "content": "\nYou are a customer complaint routing assistant\nfor Halden Credit.\n\nClassify the customer complaint into exactly\none of the following desks:\n\nCredit reporting, Debt collection, Cards, Bank and transfers, Mortgage, Student loan, Vehicle loan, Other lending\n\nReturn only the desk name.\nDo not include explanations.\n"
+        },
+        {
+            "role": "user",
+            "content": "After repeatedly complaining about the theft of my accounts, Capital One sent me a letter, stating that they don't find any account in my name. \n\nIn the subject line, they mention the account number ( endings ) XXXX and XXXX. You can see that for yourself in this publicly shared letter : XXXX XXXX XXXX In addition to the over XXXX XXXX USD ( the largest part from an inheritance from the XXXX family , that's the maiden name of my mother, and one of my security questions on file ), two payments have been sent and received by XXXX XXXX XXXX XXXX XXXX. XXXX XXXX  USD on XX/XX/XXXX and XXXX XXXX  USD on XX/XX/XXXX. Today. \n\nFurthermore, the \" bank '' has lost their banking license several months ago, and they operate illegally. They've been cut off banking interfaces and lost their ability to perform manual transactions. After their website has been taken down, they put up a spoofed website. A simple traceroute shows you that. \n\nAlso, I have recorded several Capital One XXXX calls. One \" banker '' or CS states on the record that they see my \" profile '', and, therefore, account ( s ). The second XXXX  call is as obvious as it can get. A person who doesn't have the faintest idea about banking claims to work directly for the Capital One boss, but refused to provide his legal name. The call features a female voice changer. One of the calls is here : XXXX XXXX XXXXXXXX You can listen to the second ( also to XXXX XXXX  , and maybe even the FDIC or CFPB ) here : XXXX XXXX XXXX XXXX XXXXXXXX? XXXX - or on any popular podcast platform, on XXXX, and XXXX. Should the voice changer changed voice of the male playing \" XXXX '' be cut out again, I'll gladly upload it again. \n\nAlso, for your information : XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX"
+        }
+    ],
+    "original_response": "Cards",
+    "critique": [
+        "The original prompt lists desk names without explaining their product boundaries.",
+        "The original prompt lacks guidance on classifying by the underlying product rather than the financial institution name."
+    ],
+    "improved_messages": [
+        {
+            "role": "system",
+            "content": "\nRole:\nYou are a customer complaint routing specialist\nfor Halden Credit.\n\nTask:\nClassify the customer complaint into exactly\none of the following eight desks.\n\nDesk definitions:\n\n1. Credit reporting:\n   Incorrect credit reports, credit history\n   or consumer reporting information.\n\n2. Debt collection:\n   Collection activity, recovery agents\n   and disputed debt collection.\n\n3. Cards:\n   Credit cards and prepaid cards.\n\n4. Bank and transfers:\n   Checking accounts, savings accounts,\n   money transfers and money services.\n\n5. Mortgage:\n   Home loans and mortgage servicing.\n\n6. Student loan:\n   Education loans and their repayment.\n\n7. Vehicle loan:\n   Vehicle financing, loans and leases.\n\n8. Other lending:\n   Personal loans, payday loans, title loans\n   and debt or credit management.\n\nClassification rules:\n- Identify the primary financial product.\n- Use evidence from the complaint.\n- Do not classify based solely on the name\n  of the financial institution.\n- Treat overlapping product categories carefully.\n- Do not assume a product without evidence.\n\nOutput:\nReturn only the exact desk name.\nDo not include explanations.\n"
+        },
+        {
+            "role": "user",
+            "content": "After repeatedly complaining about the theft of my accounts, Capital One sent me a letter, stating that they don't find any account in my name. \n\nIn the subject line, they mention the account number ( endings ) XXXX and XXXX. You can see that for yourself in this publicly shared letter : XXXX XXXX XXXX In addition to the over XXXX XXXX USD ( the largest part from an inheritance from the XXXX family , that's the maiden name of my mother, and one of my security questions on file ), two payments have been sent and received by XXXX XXXX XXXX XXXX XXXX. XXXX XXXX  USD on XX/XX/XXXX and XXXX XXXX  USD on XX/XX/XXXX. Today. \n\nFurthermore, the \" bank '' has lost their banking license several months ago, and they operate illegally. They've been cut off banking interfaces and lost their ability to perform manual transactions. After their website has been taken down, they put up a spoofed website. A simple traceroute shows you that. \n\nAlso, I have recorded several Capital One XXXX calls. One \" banker '' or CS states on the record that they see my \" profile '', and, therefore, account ( s ). The second XXXX  call is as obvious as it can get. A person who doesn't have the faintest idea about banking claims to work directly for the Capital One boss, but refused to provide his legal name. The call features a female voice changer. One of the calls is here : XXXX XXXX XXXXXXXX You can listen to the second ( also to XXXX XXXX  , and maybe even the FDIC or CFPB ) here : XXXX XXXX XXXX XXXX XXXXXXXX? XXXX - or on any popular podcast platform, on XXXX, and XXXX. Should the voice changer changed voice of the male playing \" XXXX '' be cut out again, I'll gladly upload it again. \n\nAlso, for your information : XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX"
+        }
+    ],
+    "corrected_response": "Bank and transfers",
+    "corrected_prediction": "Bank and transfers",
+    "corrected_is_correct": true
+}

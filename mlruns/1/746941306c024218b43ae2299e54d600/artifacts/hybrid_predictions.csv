@@ -1,0 +1,41 @@
+complaint_id,actual,ml_prediction,confidence,llm_prediction_x,selected_router,final_prediction,llm_prediction_y,llm_prediction
+8004366,Vehicle loan,Vehicle loan,0.5650894786290441,Vehicle loan,LLM,Vehicle loan,Vehicle loan,Vehicle loan
+8443765,Cards,Cards,0.6769677020398562,Cards,LLM,Cards,Cards,Cards
+8343064,Debt collection,Debt collection,0.9418244373618283,Debt collection,ML,Debt collection,Debt collection,Debt collection
+7771009,Other lending,Other lending,0.37575732655667543,Other lending,LLM,Other lending,Other lending,Other lending
+8379214,Mortgage,Mortgage,0.9449512418753513,Mortgage,ML,Mortgage,Mortgage,Mortgage
+8273406,Mortgage,Mortgage,0.5310862866355598,Mortgage,LLM,Mortgage,Mortgage,Mortgage
+7724473,Other lending,Other lending,0.30329498225052554,Debt collection,LLM,Debt collection,Debt collection,Debt collection
+7637322,Bank and transfers,Bank and transfers,0.2950567025387793,Cards,LLM,Cards,Cards,Cards
+7879445,Other lending,Other lending,0.9302637154182101,Credit reporting,ML,Other lending,Credit reporting,Credit reporting
+8321562,Cards,Cards,0.9239812574372223,Cards,ML,Cards,Cards,Cards
+8452967,Other lending,Other lending,0.2921457145453923,Credit reporting,LLM,Credit reporting,Credit reporting,Credit reporting
+7806201,Vehicle loan,Vehicle loan,0.8512354701009751,Vehicle loan,ML,Vehicle loan,Vehicle loan,Vehicle loan
+7934880,Mortgage,Mortgage,0.9989838906983374,Mortgage,ML,Mortgage,Mortgage,Mortgage
+7688537,Debt collection,Other lending,0.38518989475748344,Debt collection,LLM,Debt collection,Debt collection,Debt collection
+8084911,Debt collection,Debt collection,0.7097534728463932,Debt collection,ML,Debt collection,Debt collection,Debt collection
+8479869,Bank and transfers,Bank and transfers,0.5953079046444222,Cards,LLM,Cards,Cards,Cards
+7543763,Cards,Cards,0.9924062814962725,Cards,ML,Cards,Cards,Cards
+8221345,Debt collection,Debt collection,0.6152769369242218,Debt collection,LLM,Debt collection,Debt collection,Debt collection
+7567009,Mortgage,Bank and transfers,0.4993705726575827,Bank and transfers,LLM,Bank and transfers,Bank and transfers,Bank and transfers
+7719489,Credit reporting,Credit reporting,0.9561175551732908,Credit reporting,ML,Credit reporting,Credit reporting,Credit reporting
+8117647,Cards,Cards,0.6254817216079781,Credit reporting,LLM,Credit reporting,Credit reporting,Credit reporting
+8206966,Vehicle loan,Vehicle loan,0.9049143432401929,Vehicle loan,ML,Vehicle loan,Vehicle loan,Vehicle loan
+7608540,Vehicle loan,Vehicle loan,0.9081161319279888,Vehicle loan,ML,Vehicle loan,Vehicle loan,Vehicle loan
+7626586,Student loan,Student loan,0.9943675979897059,Student loan,ML,Student loan,Student loan,Student loan
+7948996,Mortgage,Mortgage,0.9431544287279962,Mortgage,ML,Mortgage,Mortgage,Mortgage
+7819897,Student loan,Other lending,0.45596095905730233,Student loan,LLM,Student loan,Student loan,Student loan
+8268571,Other lending,Credit reporting,0.7242614087935622,Credit reporting,ML,Credit reporting,Credit reporting,Credit reporting
+8403443,Credit reporting,Credit reporting,0.9435157964129324,Credit reporting,ML,Credit reporting,Credit reporting,Credit reporting
+7675876,Bank and transfers,Bank and transfers,0.7450996313169767,Bank and transfers,ML,Bank and transfers,Bank and transfers,Bank and transfers
+8360439,Bank and transfers,Bank and transfers,0.38977438325834773,Cards,LLM,Cards,Cards,Cards
+7636988,Bank and transfers,Bank and transfers,0.8307254325308978,Bank and transfers,ML,Bank and transfers,Bank and transfers,Bank and transfers
+8418267,Student loan,Student loan,0.9866790761467964,Student loan,ML,Student loan,Student loan,Student loan
+8300483,Credit reporting,Cards,0.6602705465777349,Credit reporting,LLM,Credit reporting,Credit reporting,Credit reporting
+8140998,Credit reporting,Credit reporting,0.2987325586573393,Credit reporting,LLM,Credit reporting,Credit reporting,Credit reporting
+7571762,Debt collection,Debt collection,0.8188853962213506,Debt collection,ML,Debt collection,Debt collection,Debt collection
+7748629,Cards,Cards,0.9798122117445998,Cards,ML,Cards,Cards,Cards
+7908337,Student loan,Student loan,0.41415076684391844,Student loan,LLM,Student loan,Student loan,Student loan
+7571069,Student loan,Student loan,0.9988439980119539,Student loan,ML,Student loan,Student loan,Student loan
+7820744,Vehicle loan,Vehicle loan,0.4796980009159845,Other lending,LLM,Other lending,Other lending,Other lending
+8631749,Credit reporting,Credit reporting,0.9743047819641493,Credit reporting,ML,Credit reporting,Credit reporting,Credit reporting

@@ -1,0 +1,3 @@
+Split,Accuracy,Macro_F1
+Original stratified split,0.858,0.7146239222252317
+Grouped split,0.8709824481422385,0.7127221641598123

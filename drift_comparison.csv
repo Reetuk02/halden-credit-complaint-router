@@ -1,0 +1,3 @@
+Evaluation Dataset,Accuracy,Macro_F1
+Historical Held-out,0.858,0.7146239222252317
+Later Period,0.824,0.6719907767517068

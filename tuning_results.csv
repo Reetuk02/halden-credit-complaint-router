@@ -1,0 +1,5 @@
+name,ngram_range,class_weight,C,Accuracy,Macro_F1
+Balanced_Weights,"(1, 1)",balanced,1.0,0.82,0.7086316659330472
+Tuning_Baseline,"(1, 1)",,1.0,0.8515625,0.7062549032159106
+Bigrams,"(1, 2)",,1.0,0.846875,0.6694810510583757
+Regularization,"(1, 1)",,0.1,0.77375,0.466516400648582
